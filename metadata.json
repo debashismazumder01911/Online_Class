@@ -1,0 +1,8 @@
+{
+  "name": "Remix Online Video Learning Management System",
+  "description": "A comprehensive video course dashboard with payment confirmation, automatic activation code generation, secure embedded YouTube playback, student progress tracking, and automated PDF certificate generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

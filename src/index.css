@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom High Density Global Styling */
+body {
+  background-color: #020617; /* slate-955 / slate-950 */
+  color: #cbd5e1; /* slate-300 */
+  font-family: "Inter", sans-serif;
+}
+
+/* Custom scrollbars for high-density feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Light Mode Overrides: Made high-density, crisp, off-white slate theme */
+.theme-light-wrapper {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+.theme-light-wrapper aside,
+.theme-light-wrapper nav {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+.theme-light-wrapper aside button,
+.theme-light-wrapper nav button {
+  color: #475569 !important;
+}
+
+.theme-light-wrapper aside button:hover,
+.theme-light-wrapper nav button:hover {
+  background-color: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+.theme-light-wrapper header {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+.theme-light-wrapper header h1,
+.theme-light-wrapper header h2 {
+  color: #0f172a !important;
+}
+
+.theme-light-wrapper .bg-slate-900,
+.theme-light-wrapper .bg-slate-950\/40,
+.theme-light-wrapper .bg-slate-950\/30 {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+}
+
+.theme-light-wrapper table {
+  background-color: #ffffff !important;
+}
+
+.theme-light-wrapper table th {
+  background-color: #f1f5f9 !important;
+  color: #475569 !important;
+  border-color: #e2e8f0 !important;
+}
+
+.theme-light-wrapper table tr:hover {
+  background-color: #f8fafc !important;
+}
+
+.theme-light-wrapper input,
+.theme-light-wrapper select,
+.theme-light-wrapper textarea {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* Micro-interactions */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slideUp {
+  animation: slideUp 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Print Overrides */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-certificate-container, #printable-certificate-container * {
+    visibility: visible;
+  }
+  #printable-certificate-container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    background-color: white !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

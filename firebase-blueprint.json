@@ -1,0 +1,21 @@
+{
+  "entities": {
+    "LmsData": {
+      "title": "LmsData",
+      "description": "LMS database documents stored in a single sync collection.",
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "description": "The synchronized array of entity records or configuration object."
+        }
+      }
+    }
+  },
+  "firestore": {
+    "lms_data/{key}": {
+      "schema": "LmsData",
+      "description": "Collection of serialized databases synchronized from the local JSON file cache."
+    }
+  }
+}
